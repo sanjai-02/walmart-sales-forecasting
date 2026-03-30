@@ -1,0 +1,9 @@
+# Data files (Essential to ignore these!)
+data/raw/
+data/processed/*.csv
+
+# Python/Environment noise
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+venv/
