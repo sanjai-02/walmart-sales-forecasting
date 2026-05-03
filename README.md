@@ -109,7 +109,7 @@ $$WAPE = \frac{\sum |actual - predicted|}{\sum |actual|} \times 100$$
 ### 1. Environment Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/walmart-sales-forecasting.git
+git clone https://github.com/sanjai-c/walmart-sales-forecasting.git
 cd walmart-sales-forecasting
 pip install -r requirements.txt
 ```
@@ -233,12 +233,22 @@ walmart-sales-forecasting/
 │   └── sales_forecasting_final.ipynb    # Main pipeline notebook
 ├── data/
 │   ├── raw/                              # Original Kaggle datasets
-│   │   ├── train.csv
-│   │   ├── test.csv
-│   │   ├── features.csv
+│   │   ├── train/
+│   │   │   └── train.csv
+│   │   ├── test/
+│   │   │   └── test.csv
+│   │   ├── features/
+│   │   │   └── features.csv
+│   │   ├── sampleSubmission/
+│   │   │   └── sampleSubmission.csv
 │   │   └── stores.csv
-│   └── processed/
-│       └── walmart_final_submission.csv  # Model predictions
+│   └── processed/                        # Auto-generated on run
+│       ├── features_correlation.png
+│       ├── model_metrics_comparisons.png
+│       ├── model_forecast_actual_comp_store1_dept1.png
+│       ├── best_model_feature_importance.png
+│       ├── walmart_final_submission.csv
+│       └── walmart_sales_xgboost_model.pkl
 ├── requirements.txt                      # Package dependencies
 └── README.md                             # This file
 ```
@@ -255,8 +265,10 @@ walmart-sales-forecasting/
 | xgboost | ≥1.5.0 | Gradient boosting (winning model) |
 | statsmodels | ≥0.13.0 | SARIMAX for statistical validation |
 | plotly | ≥5.0.0 | Interactive visualizations |
+| kaleido | ≥0.2.1 | Plotly static image export (PNG) |
 | matplotlib | ≥3.3.0 | Static plots |
 | seaborn | ≥0.11.0 | Statistical visualization |
+| joblib | ≥1.2.0 | Model serialization |
 
 Install dependencies:
 ```bash

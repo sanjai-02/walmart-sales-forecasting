@@ -1,6 +1,8 @@
 # Data files (Essential to ignore these!)
 data/raw/
 data/processed/*.csv
+data/processed/*.pkl
+data/processed/*.joblib
 
 # Python/Environment noise
 __pycache__/
